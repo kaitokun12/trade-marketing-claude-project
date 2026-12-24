@@ -1,0 +1,1 @@
+Write the post-event report from the sales, stock and cost data attached: target vs actual, sell-out by SKU, gifts used and remaining (initial - used = remaining), planned vs actual cost, cost-to-revenue, what worked, what to change. Mark missing data TBC; do not estimate.

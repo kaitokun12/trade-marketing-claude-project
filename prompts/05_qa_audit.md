@@ -1,0 +1,1 @@
+Audit the attached plan, deck and posts as a strict approver. Run knowledge/qa_checklist.md line by line. Recalculate every total. Report a table: severity, file and cell/page, what is wrong, evidence, fix. Do not change the files. Say what you could not check.
