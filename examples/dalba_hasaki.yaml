@@ -1,0 +1,243 @@
+# From the d'Alba source files. Left as found, so the validator shows real problems.
+# Hot-deal gift SKU 'TBU' is how the source lists the keyring.
+brand: d'Alba
+retailer: Hasaki
+tagline: Đại Tiệc Deal Hời – Rạng Ngời Làn Da
+objective: push_sales
+store: Hasaki Phan Đăng Lưu
+address: 176 Phan Đăng Lưu, phường Đức Nhuận, TP. Hồ Chí Minh
+start_date: '2026-12-25'
+end_date: '2026-12-27'
+fx_vnd_per_krw: 19
+backup_fee_pct: 0.15
+vat_pct: 0.08
+forecast_revenue_vnd: null
+gifts:
+- sku: DAL_FACE002
+  barcode: '8809563068753'
+  name: d'Alba White Truffle First Spray Serum 100ml
+  type: gwp
+  qty: 15
+  cost: 257000
+- sku: DAL_FACE002
+  barcode: '8809563068753'
+  name: d'Alba White Truffle First Spray Serum 100ml
+  type: tester
+  qty: 1
+  cost: 257000
+- sku: DAL_FACE003
+  barcode: '8809563064823'
+  name: d'Alba White Truffle Vital Spray Serum 100ml
+  type: tester
+  qty: 1
+  cost: 257000
+- sku: DAL_SUN007
+  barcode: '8809971480017'
+  name: d'Alba Waterfull Tone-Up Sun Cream (Purple) 50ml
+  type: tester
+  qty: 1
+  cost: 292000
+- sku: DAL_FACE006
+  barcode: '8809331319964'
+  name: D'ALBA WHITE TRUFFLE REFRESH AQUA SERUM 100ML
+  type: tester
+  qty: 1
+  cost: 257000
+- sku: DAL_SUN003
+  barcode: '8809782554884'
+  name: d'Alba Waterfull Tone-Up Sun Cream 50ml
+  type: tester
+  qty: 1
+  cost: 292000
+- sku: DAL_SUN008
+  barcode: '8809971488495'
+  name: d'Alba Clean Tea Tree Liposome Tone-Up Sun Cream (Green) 50ml
+  type: tester
+  qty: 1
+  cost: 292000
+- sku: DAL_FACE204
+  barcode: '8809463994404'
+  name: d'Alba Vita Toning Serum Toner 180ml
+  type: tester
+  qty: 1
+  cost: 257000
+- sku: DAL_SKIN003
+  barcode: '8800368600087'
+  name: d'Alba Vita Toning Capsule Serum Niacinamide 5% 50ml
+  type: tester
+  qty: 1
+  cost: 333000
+- sku: DAL_FACE211
+  barcode: '8800368600032'
+  name: d'Alba Vita Toning Capsule Cream Niacinamide 5% 55g
+  type: tester
+  qty: 1
+  cost: 514000
+- sku: TBU
+  barcode: '8809676155371'
+  name: d'Alba Pink Logo Heart Padding & Mini Tone-Up Sun Cream Keyring
+  type: gwp
+  qty: 30
+  cost: 3000
+- sku: DAL_GIFT071
+  barcode: '8000000000528'
+  name: d'Alba Waterfull Tone-Up Sun Cream (Purple) 20ml
+  type: gwp
+  qty: 30
+  cost: 15000
+- sku: DAL_MASK005
+  barcode: '8809676155357'
+  name: d'Alba Clean Tea Tree Liposome Cica Calming Mask
+  type: gwp
+  qty: 100
+  cost: 45000
+- sku: DAL_MASK001
+  barcode: '8809563064373'
+  name: d'Alba White Truffle Nourishing Treatment Mask 1 pcs
+  type: gwp
+  qty: 200
+  cost: 40000
+- sku: DAL_CBGIFT035
+  barcode: '880900000027'
+  name: (GWP) D'ALBA VITA TONING SERUM TONER (BLISTER) 2.4ML*3EA (GIFT024X3) x 2
+  type: gwp
+  qty: 293
+  cost: 0
+- sku: DAL_GIFT023
+  barcode: '8809000000164'
+  name: (GWP) D'ALBA VITA TONING CAPSULE CREAM (BLISTER) 1.5 G
+  type: gwp
+  qty: 300
+  cost: 2000
+- sku: DAL_GIFT067
+  barcode: '8809676157993'
+  name: (GWP) d'Alba mini Tweed Pouch (White)
+  type: gwp
+  qty: 30
+  cost: 2000
+- sku: DAL_GIFT054
+  barcode: '8809676157030'
+  name: '[Dalba] Vita Toning Capsule Cream (Tube) 10g'
+  type: gwp
+  qty: 30
+  cost: 13000
+- sku: DAL_GIFT066
+  barcode: '8809676157917'
+  name: '[Dalba] d''Alba Vita Toning Capsule Serum 10ml'
+  type: gwp
+  qty: 30
+  cost: 8000
+- sku: DAL_GIFT055
+  barcode: '8809676157047'
+  name: '[Dalba] Waterfull Tone up Suncream (Cover Beige) 10ml'
+  type: gwp
+  qty: 60
+  cost: 8000
+mechanics:
+- name: Hot deal
+  condition: 'Bill 429K: 1 full size + 1 gift'
+  bill_vnd: 429000
+  cap_per_day: 5
+  gifts:
+  - sku: DAL_FACE002
+    qty: 1
+  - sku: TBU
+    qty: 1
+- name: Check-in
+  condition: Like pages, play, post with hashtags
+  bill_vnd: null
+  cap_per_day: null
+  gifts:
+  - sku: DAL_CBGIFT035
+    qty: 1
+  - sku: DAL_GIFT023
+    qty: 1
+- name: Low tier
+  condition: 'Bill 319K: 2 gifts'
+  bill_vnd: 319000
+  cap_per_day: null
+  gifts:
+  - sku: DAL_GIFT055
+    qty: 1
+  - sku: DAL_MASK001
+    qty: 1
+- name: High tier
+  condition: 'Bill 689K: 3 gifts (third is random)'
+  bill_vnd: 689000
+  cap_per_day: null
+  gifts:
+  - sku: DAL_GIFT071
+    qty: 1
+  - sku: DAL_MASK001
+    qty: 1
+- name: Lucky draw
+  condition: 'Bill 689K: 1 turn, one random gift from this list'
+  bill_vnd: 689000
+  cap_per_day: null
+  gifts:
+  - sku: DAL_GIFT067
+    qty: 1
+  - sku: DAL_GIFT066
+    qty: 1
+  - sku: DAL_GIFT054
+    qty: 1
+  - sku: DAL_MASK005
+    qty: 1
+cash_costs:
+- item: Standee 60x160
+  unit_cost: 200000
+  qty: 1
+  actual: null
+- item: Tent card A5
+  unit_cost: 150000
+  qty: 2
+  actual: null
+- item: Flip card 30x40
+  unit_cost: 2000000
+  qty: 1
+  actual: null
+- item: Wobbler
+  unit_cost: 50000
+  qty: 2
+  actual: null
+- item: Hashtag board
+  unit_cost: 100000
+  qty: 2
+  actual: null
+- item: Lucky draw
+  unit_cost: 1000000
+  qty: 1
+  actual: null
+- item: Booth (available)
+  unit_cost: 0
+  qty: 1
+  actual: null
+- item: Delivery and setup
+  unit_cost: 5000000
+  qty: 1
+  actual: null
+- item: PG (person-day)
+  unit_cost: 900000
+  qty: 3
+  actual: null
+posts:
+- type: announcement
+  date: '2026-12-19'
+- type: remind_d2
+  date: '2026-12-23'
+- type: remind_d1
+  date: '2026-12-24'
+- type: recap
+  date: '2026-12-28'
+pic:
+- date: '2026-12-26'
+  role: Trade exec
+- date: '2026-12-27'
+  role: Trade exec
+forbidden_words:
+- Guardian
+- Torriden
+- wellage
+- celimax
+copy_texts:
+- Come to Guardian Sense City to check in d'Alba x Hasaki event
