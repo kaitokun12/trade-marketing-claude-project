@@ -1,0 +1,34 @@
+# Single source of truth for one campaign. Use null if unknown; never guess.
+brand: null
+retailer: null
+tagline: null
+objective: null          # launch | push_sales
+store: null
+address: null
+start_date: null         # YYYY-MM-DD
+end_date: null
+fx_vnd_per_krw: null
+backup_fee_pct: null     # e.g. 0.10
+vat_pct: null            # e.g. 0.08
+forecast_revenue_vnd: null
+
+gifts:                   # cost = unit cost VND; testers: type tester
+  - {sku: null, barcode: null, name: null, type: gwp, qty: 0, cost: 0}
+
+mechanics:               # cap_per_day: null = while stock lasts
+  - {name: null, condition: null, bill_vnd: null, cap_per_day: null, gifts: [{sku: null, qty: 1}]}
+
+cash_costs:              # planned, before VAT; actual may stay null
+  - {item: null, unit_cost: 0, qty: 0, actual: null}
+
+posts:
+  - {type: announcement, date: null}
+  - {type: remind_d2, date: null}
+  - {type: remind_d1, date: null}
+  - {type: recap, date: null}
+
+pic:                     # one entry per event day
+  - {date: null, role: null}
+
+forbidden_words: []      # other brands / retailers that must not appear
+copy_texts: []           # paste post and KOC copy here to scan it
